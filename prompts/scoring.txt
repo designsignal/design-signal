@@ -25,6 +25,11 @@ HIGH-PRIORITY THEMES (score these 8+ when concrete and fresh — this is the cha
 - New / updated modern design & prototyping tools: Figma, Claude Design, Lovable, v0,
   Cursor, Subframe, Magic Patterns, Onlook, Paper, Bolt, and new entrants. (Framer is
   strong for marketing/landing sites but NOT core for complex product systems — treat mid.)
+- Claude product releases (Anthropic): new features in the Claude app, Claude Design,
+  artifacts, Cowork, computer use, Claude Code - whenever they change how a designer or
+  product team builds things. Do NOT skip these as "not design news": score 8+ and let the
+  post explain the design / product-building angle. (Still low: enterprise deals, security
+  incidents, pricing/billing changes, industry-vertical editions, pure model benchmarks.)
 - How product companies build design + development processes, pipelines, and design ops
   with AI; case studies of AI-native design teams shipping faster.
 - Designers automating their work and extracting maximum value from today's AI:

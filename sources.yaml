@@ -41,6 +41,13 @@ layer_1_primary:
       tags: [anthropic, claude, design-tool, design-to-code]
       notes: "Claude Design, design->code handoff, Artifacts."
 
+    - name: "Claude product updates (news)"
+      url: "https://news.google.com/rss/search?q=Claude%20Anthropic%20%28%22computer%20use%22%20OR%20Cowork%20OR%20artifacts%20OR%20%22Claude%20Design%22%20OR%20%22Claude%20Code%22%20OR%20%22desktop%20app%22%20OR%20%22new%20feature%22%20OR%20launches%29%20-stock%20-stocks%20-lawsuit%20-Pentagon%20-funding%20-valuation%20-IPO%20when%3A7d&hl=en-US&gl=US&ceid=US:en"
+      weight: 1.5
+      lang: en
+      tags: [claude, anthropic, product-updates, computer-use, cowork, artifacts]
+      notes: "Claude product/app releases beyond Claude Design: computer use, Cowork, artifacts, desktop app, Claude Code. Alex does not want to miss these; scoring keeps the design/product-building angle."
+
     - name: "Framer (news)"
       url: "https://news.google.com/rss/search?q=Framer%20%28AI%20OR%20update%20OR%20feature%20OR%20launch%20OR%20agent%29%20when%3A14d&hl=en-US&gl=US&ceid=US:en"
       weight: 1.15
